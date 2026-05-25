@@ -74,7 +74,7 @@ async function countAvailableTracks() {
   let count = 0;
   for (let i = 1; i <= 20; i++) {
     try {
-      const res = await fetch(`/music/${i}.mp3`, { method: 'HEAD' });
+      const res = await fetch(`./music/${i}.mp3`, { method: 'HEAD' });
       if (res.ok) {
         count = i;
       } else {
@@ -136,7 +136,7 @@ function initAudio() {
 
 function loadTrack(index) {
   currentTrackIndex = index;
-  audio.src = `/music/${index}.mp3`;
+  audio.src = `./music/${index}.mp3`;
   currentTrackLabel.textContent = `Now Playing: Track ${index}`;
   if (isPlaying) {
     audio.play().catch(e => console.error("Playback failed:", e));
