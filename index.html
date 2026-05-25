@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chill-With-Hatty</title>
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Main Application Container -->
+    <div id="app">
+      <!-- Visualizer Canvas -->
+      <canvas id="visualizer"></canvas>
+      
+      <!-- Audio Player UI (Minimal) -->
+      <div id="player-ui" class="hidden">
+        <h2 id="current-track">Now Playing: Track 1</h2>
+        <div class="controls">
+          <button id="btn-prev">⏮</button>
+          <button id="btn-playpause">⏸</button>
+          <button id="btn-next">⏭</button>
+        </div>
+        <a href="https://audius.co/hatty" target="_blank" id="audius-link">Listen On Audius</a>
+      </div>
+    </div>
+
+    <!-- Splash Screen -->
+    <div id="splash">
+      <div class="record"></div>
+      <div id="notes-container"></div>
+      <div class="content">
+        <h1 class="glitch" data-text="Chill-With-Hatty">Chill-With-Hatty</h1>
+        <p class="subtitle glitch" data-text="Created by HattyHats">Created by HattyHats</p>
+        <button id="enter-btn">Click to Enter</button>
+      </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
